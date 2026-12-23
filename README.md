@@ -5,7 +5,7 @@
 ![Static Badge](https://img.shields.io/badge/Javascript-yellow)
 ![Static Badge](https://img.shields.io/badge/GitHub-gray)
 
-**اسم المشروع:** ...
+**اسم المشروع:** IVS — Infrastructure Visualization & Simulation(**مؤقتا**)
 
 **حالة المشروع:** قيد التطوير
 
