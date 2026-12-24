@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title></title>
+    <h1 style="color: white;"> Welcome </h1>
+</head>
+
+<body bgcolor="#101010">
+    <form>
+        <label for="Fullname" style="color: white;">Fullname </label>
+        <input type="text" id="Fullname" name="Fullname" required>
+        <br>
+        <label for="Username" style="color: white;">Username</label>
+        <input type="text" id="Username" name="Username" required>
+        <br>
+        <label for="Email" style="color: white;">Email</label>
+        <input type="Email" id="Email" name="Email" required>
+        <br>
+        <label for="Password" style="color: white;">Password </label>
+        <input type="Password" id="Password" name="Password" required>
+        <br>
+        <label for="Confirm Password" style="color: white;">Confirm Password </label>
+        <input type="password" id="Confirm Password" name="Confirm Password" required>
+        <br>
+        <label for="birthdate" style="color: white;">Date of Birth </label>
+        <input type="date" id="birthdate" name="birthdate" required>
+        <br>
+        <label for="Cauntry" style="color:white">Cauntry</label>
+        <input type="Cauntry" id="Cauntry" name="Cauntry" required>
+        <br>
+        <label for="City" style="color: white;">City</label>
+        <input type="City" id="City" name="City" required>
+        <br>
+        <label for="terms" style="color: #D4AF37;"> Igree to the Terms.</label>
+        <input type="checkbox" id="terms" name="terms" value="terms" required>
+        <br>
+        <form action="3.html">
+            <button style="color: #fcc511;">Sign up</button> 
+        </form>
+<p style="color: #D4AF37;">Have you account?<a href="kenan.html">Sign in</a></p>
+    <script>
+        alert("hi")
+        let inputs = document.querySelectorAll("input");
+        inputs.forEach(function (input, index) {
+            input.addEventListener("keydown", function (event) {
+                if (event.key === "Enter") {
+                    event.preventDefault();
+                    let nextInput = inputs[index + 1]
+                    if (nextInput) {
+                        nextInput.focus();
+                    }
+                }
+            }
+    </script>
+
+</body>
+
+</html>
